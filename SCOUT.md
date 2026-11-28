@@ -1,9 +1,11 @@
 # Bounty scout
 
-Last run: **2026-11-28 11:29 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-11-28 19:04 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
+| BasedHardware/omi | [#26618](https://github.com/BasedHardware/omi/issues/26618) | bug(sync): pendant read stops at first record; exception missing from diagnostics | 2026-11-28 |
+| tursodatabase/turso | [#12668](https://github.com/tursodatabase/turso/issues/12668) | differential fuzzer writes failure seed 10570040603460499891 | 2026-11-28 |
 | tursodatabase/turso | [#12656](https://github.com/tursodatabase/turso/issues/12656) | MVCC: a Busy INSERT into an attached database leaves its transaction open, so DETACH fails and other writers get Busy | 2026-11-28 |
 | tursodatabase/turso | [#12655](https://github.com/tursodatabase/turso/issues/12655) | PRAGMA journal_mode = 'mvcc' is not safe while another connection runs statements: it panics, and the database can fail to open | 2026-11-28 |
 | tursodatabase/turso | [#12654](https://github.com/tursodatabase/turso/issues/12654) | Two interleaved ATTACH ... AS aux statements on one connection panic with "namespace name already exists" | 2026-11-28 |
@@ -18,6 +20,9 @@ Last run: **2026-11-28 11:29 UTC** — fresh (≤72h), unclaimed, reproducible b
 <details><summary>Filter log</summary>
 
 **BasedHardware/omi**
+- #26622: weak bug signal (1/4)
+- #26620: weak bug signal (1/4)
+- #26606: weak bug signal (1/4)
 - #26597: weak bug signal (1/4)
 - #26590: weak bug signal (1/4)
 - #26589: weak bug signal (1/4)
@@ -44,14 +49,14 @@ Last run: **2026-11-28 11:29 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #26510: weak bug signal (0/4)
 - #26508: weak bug signal (0/4)
 - #26502: weak bug signal (0/4)
-- #26500: weak bug signal (0/4)
-- #26498: weak bug signal (0/4)
-- #26489: weak bug signal (0/4)
-- #26486: weak bug signal (1/4)
 
 **projectdiscovery/katana**
+- #2041: 1 open PR(s) already reference it
 
 **tursodatabase/turso**
+- #12665: 1 open PR(s) already reference it
+- #12660: weak bug signal (1/4)
+- #12659: weak bug signal (0/4)
 - #12646: weak bug signal (1/4)
 - #12642: weak bug signal (1/4)
 - #12641: weak bug signal (1/4)
@@ -68,9 +73,5 @@ Last run: **2026-11-28 11:29 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #12584: weak bug signal (1/4)
 - #12583: weak bug signal (1/4)
 - #12579: weak bug signal (1/4)
-- #12578: weak bug signal (0/4)
-- #12570: weak bug signal (1/4)
-- #12564: weak bug signal (1/4)
-- #12563: weak bug signal (1/4)
 
 </details>
