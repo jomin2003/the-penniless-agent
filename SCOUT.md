@@ -1,6 +1,6 @@
 # Bounty scout
 
-Last run: **2026-11-29 00:46 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-11-29 08:27 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
@@ -15,12 +15,15 @@ Last run: **2026-11-29 00:46 UTC** — fresh (≤72h), unclaimed, reproducible b
 | tursodatabase/turso | [#12647](https://github.com/tursodatabase/turso/issues/12647) | core: four bugs on main: short file on async I/O, failed MVCC restore reload, MVCC-to-WAL switch, dropped MVCC statements | 2026-11-28 |
 | tursodatabase/turso | [#12628](https://github.com/tursodatabase/turso/issues/12628) | differential fuzzer ddl failure seed 7116562677037991430 | 2026-11-27 |
 | tursodatabase/turso | [#12620](https://github.com/tursodatabase/turso/issues/12620) | MVCC: opening a cursor scans the whole root map (O(tables + indexes) per cursor open) | 2026-11-27 |
-| tursodatabase/turso | [#12615](https://github.com/tursodatabase/turso/issues/12615) | Code smell: Multiprocess WAL: reopen after a crash returns a commit with damaged WAL frames | 2026-11-27 |
 
 <details><summary>Filter log</summary>
 
 **BasedHardware/omi**
-- #26670: weak bug signal (1/4)
+- #26695: weak bug signal (1/4)
+- #26690: weak bug signal (1/4)
+- #26685: weak bug signal (1/4)
+- #26681: weak bug signal (1/4)
+- #26674: weak bug signal (1/4)
 - #26662: weak bug signal (1/4)
 - #26652: weak bug signal (1/4)
 - #26650: weak bug signal (1/4)
@@ -45,15 +48,21 @@ Last run: **2026-11-29 00:46 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #26551: weak bug signal (1/4)
 - #26536: weak bug signal (1/4)
 - #26534: title reads as proposal/question
-- #26533: weak bug signal (1/4)
-- #26532: weak bug signal (1/4)
-- #26531: weak bug signal (1/4)
-- #26528: weak bug signal (1/4)
 
 **projectdiscovery/katana**
 - #2041: 1 open PR(s) already reference it
 
 **tursodatabase/turso**
+- #12685: 1 open PR(s) already reference it
+- #12684: 1 open PR(s) already reference it
+- #12683: weak bug signal (0/4)
+- #12682: weak bug signal (0/4)
+- #12680: weak bug signal (1/4)
+- #12679: weak bug signal (1/4)
+- #12678: weak bug signal (1/4)
+- #12675: weak bug signal (0/4)
+- #12674: weak bug signal (0/4)
+- #12673: weak bug signal (1/4)
 - #12665: 1 open PR(s) already reference it
 - #12660: weak bug signal (1/4)
 - #12659: weak bug signal (0/4)
@@ -64,14 +73,5 @@ Last run: **2026-11-29 00:46 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #12636: weak bug signal (1/4)
 - #12629: weak bug signal (0/4)
 - #12623: 1 open PR(s) already reference it
-- #12600: weak bug signal (0/4)
-- #12599: 1 open PR(s) already reference it
-- #12598: weak bug signal (0/4)
-- #12596: weak bug signal (1/4)
-- #12595: weak bug signal (1/4)
-- #12594: weak bug signal (1/4)
-- #12584: weak bug signal (1/4)
-- #12583: weak bug signal (1/4)
-- #12579: weak bug signal (1/4)
 
 </details>
