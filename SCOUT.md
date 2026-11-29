@@ -1,6 +1,6 @@
 # Bounty scout
 
-Last run: **2026-11-28 19:04 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-11-29 00:46 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
@@ -20,6 +20,15 @@ Last run: **2026-11-28 19:04 UTC** — fresh (≤72h), unclaimed, reproducible b
 <details><summary>Filter log</summary>
 
 **BasedHardware/omi**
+- #26670: weak bug signal (1/4)
+- #26662: weak bug signal (1/4)
+- #26652: weak bug signal (1/4)
+- #26650: weak bug signal (1/4)
+- #26647: weak bug signal (1/4)
+- #26644: weak bug signal (1/4)
+- #26640: weak bug signal (1/4)
+- #26635: weak bug signal (1/4)
+- #26633: weak bug signal (1/4)
 - #26622: weak bug signal (1/4)
 - #26620: weak bug signal (1/4)
 - #26606: weak bug signal (1/4)
@@ -40,15 +49,6 @@ Last run: **2026-11-28 19:04 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #26532: weak bug signal (1/4)
 - #26531: weak bug signal (1/4)
 - #26528: weak bug signal (1/4)
-- #26525: weak bug signal (1/4)
-- #26523: weak bug signal (1/4)
-- #26522: weak bug signal (0/4)
-- #26520: weak bug signal (1/4)
-- #26514: weak bug signal (0/4)
-- #26513: weak bug signal (0/4)
-- #26510: weak bug signal (0/4)
-- #26508: weak bug signal (0/4)
-- #26502: weak bug signal (0/4)
 
 **projectdiscovery/katana**
 - #2041: 1 open PR(s) already reference it
