@@ -1,81 +1,77 @@
 # Bounty scout
 
-Last run: **2026-12-03 04:43 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-04 05:47 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
-| tursodatabase/turso | [#13025](https://github.com/tursodatabase/turso/issues/13025) | Code smell: A subquery in LIMIT, OFFSET or a join ON clause cannot read the statement's CTEs | 2026-12-03 |
-| tursodatabase/turso | [#13016](https://github.com/tursodatabase/turso/issues/13016) | differential fuzzer ordered-aggregates failure seed 6713963077498877564 | 2026-12-02 |
-| tursodatabase/turso | [#13011](https://github.com/tursodatabase/turso/issues/13011) | differential fuzzer ordered-aggregates failure seed 15842877603485503644 | 2026-12-02 |
-| tursodatabase/turso | [#13010](https://github.com/tursodatabase/turso/issues/13010) | Code smell: ALTER TABLE leaves different foreign keys in the session than after reopen | 2026-12-02 |
-| tursodatabase/turso | [#12999](https://github.com/tursodatabase/turso/issues/12999) | Code smell: DISTINCT, GROUP BY and UNION accept json values that ORDER BY refuses | 2026-12-02 |
-| tursodatabase/turso | [#12993](https://github.com/tursodatabase/turso/issues/12993) | Flaky test: turso sync::tests::test_sync_cancelled_operations_lose_no_rows | 2026-12-02 |
-| tursodatabase/turso | [#12988](https://github.com/tursodatabase/turso/issues/12988) | differential fuzzer joins failure seed 6834400754815189734 | 2026-12-02 |
-| tursodatabase/turso | [#12976](https://github.com/tursodatabase/turso/issues/12976) | differential fuzzer ordered-aggregates failure seed 8061619369423663722 | 2026-12-02 |
-| tursodatabase/turso | [#12974](https://github.com/tursodatabase/turso/issues/12974) | differential fuzzer ordered-aggregates failure seed 2045495973842984454 | 2026-12-02 |
-| tursodatabase/turso | [#12973](https://github.com/tursodatabase/turso/issues/12973) | Code smell: HAVING and ORDER BY pick a result alias over a table column of the same name | 2026-12-02 |
-| tursodatabase/turso | [#12968](https://github.com/tursodatabase/turso/issues/12968) | differential fuzzer ordered-aggregates failure seed 14441623651156345360 | 2026-12-02 |
-| tursodatabase/turso | [#12966](https://github.com/tursodatabase/turso/issues/12966) | CDC: COMMIT writes a COMMIT record with no row changes after a failed statement or ROLLBACK TO | 2026-12-02 |
+| BasedHardware/omi | [#27239](https://github.com/BasedHardware/omi/issues/27239) | CV1: T5838 WAKE reads high within ~5 ms of every AAD entry (even with AAD not enabled) → ~1.1 s audio gap every ~12 s while connected (3.0.24) | 2026-12-03 |
+| tursodatabase/turso | [#13120](https://github.com/tursodatabase/turso/issues/13120) | differential fuzzer balanced failure seed 16963074351822203946 | 2026-12-04 |
+| tursodatabase/turso | [#13119](https://github.com/tursodatabase/turso/issues/13119) | Code smell: VALUES and UNION do not convert string literals to the column's common type | 2026-12-04 |
+| tursodatabase/turso | [#13117](https://github.com/tursodatabase/turso/issues/13117) | differential fuzzer ordered-aggregates failure seed 9867405062721491437 | 2026-12-04 |
+| tursodatabase/turso | [#13113](https://github.com/tursodatabase/turso/issues/13113) | differential fuzzer ordered-aggregates failure seed 17669453844533606512 | 2026-12-04 |
+| tursodatabase/turso | [#13109](https://github.com/tursodatabase/turso/issues/13109) | differential fuzzer ordered-aggregates failure seed 9579965046599027305 | 2026-12-03 |
+| tursodatabase/turso | [#13096](https://github.com/tursodatabase/turso/issues/13096) | turso_serverless: tls_config_offers_post_quantum_key_exchange_first aborts with 0xc0000409 on Windows CI | 2026-12-03 |
+| tursodatabase/turso | [#13084](https://github.com/tursodatabase/turso/issues/13084) | differential fuzzer ordered-aggregates failure seed 13410427564575927236 | 2026-12-03 |
+| tursodatabase/turso | [#13078](https://github.com/tursodatabase/turso/issues/13078) | differential fuzzer balanced failure seed 3720121868509714447 | 2026-12-03 |
+| tursodatabase/turso | [#13065](https://github.com/tursodatabase/turso/issues/13065) | differential fuzzer ordered-aggregates failure seed 191359486706761300 | 2026-12-03 |
+| tursodatabase/turso | [#13058](https://github.com/tursodatabase/turso/issues/13058) | Code smell: ALTER TABLE rejects valid triggers that use a CTE or a table-valued function | 2026-12-03 |
+| tursodatabase/turso | [#13043](https://github.com/tursodatabase/turso/issues/13043) | A failed statement leaves its deferred foreign key violation, so COMMIT fails | 2026-12-03 |
 
 <details><summary>Filter log</summary>
 
 **BasedHardware/omi**
+- #27323: weak bug signal (1/4)
+- #27318: weak bug signal (1/4)
+- #27313: weak bug signal (1/4)
+- #27294: weak bug signal (1/4)
+- #27291: weak bug signal (1/4)
+- #27288: weak bug signal (1/4)
+- #27287: weak bug signal (1/4)
+- #27284: weak bug signal (1/4)
+- #27283: weak bug signal (1/4)
+- #27268: weak bug signal (1/4)
+- #27267: weak bug signal (1/4)
+- #27261: weak bug signal (1/4)
+- #27246: weak bug signal (1/4)
+- #27244: weak bug signal (1/4)
+- #27232: weak bug signal (1/4)
+- #27229: weak bug signal (1/4)
+- #27222: weak bug signal (1/4)
+- #27221: weak bug signal (1/4)
+- #27220: weak bug signal (1/4)
+- #27217: weak bug signal (1/4)
+- #27212: weak bug signal (1/4)
+- #27205: weak bug signal (1/4)
+- #27187: weak bug signal (1/4)
 - #27185: weak bug signal (1/4)
 - #27179: weak bug signal (1/4)
 - #27152: weak bug signal (1/4)
 - #27127: weak bug signal (0/4)
 - #27122: weak bug signal (0/4)
 - #27111: weak bug signal (1/4)
-- #27093: weak bug signal (1/4)
-- #27090: weak bug signal (1/4)
-- #27088: weak bug signal (1/4)
-- #27087: 1 open PR(s) already reference it
-- #27069: weak bug signal (1/4)
-- #27066: weak bug signal (1/4)
-- #27059: weak bug signal (1/4)
-- #27050: weak bug signal (1/4)
-- #27046: weak bug signal (1/4)
-- #27041: weak bug signal (1/4)
-- #27036: weak bug signal (1/4)
-- #27032: weak bug signal (1/4)
-- #27029: weak bug signal (1/4)
-- #27021: weak bug signal (1/4)
-- #27020: 1 open PR(s) already reference it
-- #27018: 2 open PR(s) already reference it
-- #27017: 2 open PR(s) already reference it
-- #27015: weak bug signal (1/4)
-- #26993: weak bug signal (1/4)
-- #26991: weak bug signal (1/4)
-- #26990: weak bug signal (1/4)
-- #26989: weak bug signal (1/4)
-- #26988: weak bug signal (1/4)
-- #26987: weak bug signal (1/4)
 
 **projectdiscovery/katana**
-- #2070: weak bug signal (1/4)
-- #2068: weak bug signal (1/4)
 - #2063: 1 open PR(s) already reference it
-- #2061: 1 open PR(s) already reference it
-- #2059: 1 open PR(s) already reference it
 
 **tursodatabase/turso**
-- #13034: weak bug signal (0/4)
-- #13028: weak bug signal (1/4)
-- #13027: weak bug signal (0/4)
-- #13026: weak bug signal (0/4)
-- #13024: weak bug signal (1/4)
-- #13023: weak bug signal (0/4)
-- #13017: weak bug signal (0/4)
-- #13007: weak bug signal (0/4)
-- #13006: weak bug signal (0/4)
-- #13005: weak bug signal (0/4)
-- #13004: weak bug signal (0/4)
-- #13001: weak bug signal (0/4)
-- #13000: weak bug signal (1/4)
-- #12998: weak bug signal (1/4)
-- #12987: weak bug signal (1/4)
-- #12986: weak bug signal (1/4)
-- #12977: weak bug signal (1/4)
-- #12972: weak bug signal (1/4)
+- #13118: weak bug signal (1/4)
+- #13106: weak bug signal (1/4)
+- #13105: weak bug signal (1/4)
+- #13086: weak bug signal (0/4)
+- #13085: weak bug signal (1/4)
+- #13083: weak bug signal (1/4)
+- #13080: weak bug signal (0/4)
+- #13079: weak bug signal (1/4)
+- #13076: 2 open PR(s) already reference it
+- #13071: weak bug signal (1/4)
+- #13069: weak bug signal (1/4)
+- #13068: weak bug signal (1/4)
+- #13067: weak bug signal (0/4)
+- #13066: weak bug signal (1/4)
+- #13062: weak bug signal (1/4)
+- #13057: weak bug signal (1/4)
+- #13045: weak bug signal (0/4)
+- #13044: weak bug signal (1/4)
+- #13042: weak bug signal (1/4)
 
 </details>
