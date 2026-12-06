@@ -1,11 +1,11 @@
 # Bounty scout
 
-Last run: **2026-12-06 02:38 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-06 11:36 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
 | BasedHardware/omi | [#27486](https://github.com/BasedHardware/omi/issues/27486) | iOS 1694: persistent native picker unavailable; pre-pair native diagnostics gap | 2026-12-05 |
-| tursodatabase/turso | [#13243](https://github.com/tursodatabase/turso/issues/13243) | asinh() and acosh() return Inf for finite arguments above about 9e307 | 2026-12-05 |
+| tursodatabase/turso | [#13260](https://github.com/tursodatabase/turso/issues/13260) | optimizer: without statistics, an index that gives the ORDER BY order beats an equality seek plus sort and scans the whole table | 2026-12-06 |
 | tursodatabase/turso | [#13232](https://github.com/tursodatabase/turso/issues/13232) | differential fuzzer ordered-aggregates failure seed 6886995562795195054 | 2026-12-05 |
 | tursodatabase/turso | [#13222](https://github.com/tursodatabase/turso/issues/13222) | differential fuzzer writes failure seed 16732396717465442173 | 2026-12-05 |
 | tursodatabase/turso | [#13209](https://github.com/tursodatabase/turso/issues/13209) | differential fuzzer ordered-aggregates failure seed 12761786803454349894 | 2026-12-05 |
@@ -19,6 +19,9 @@ Last run: **2026-12-06 02:38 UTC** — fresh (≤72h), unclaimed, reproducible b
 <details><summary>Filter log</summary>
 
 **BasedHardware/omi**
+- #27553: weak bug signal (1/4)
+- #27543: weak bug signal (0/4)
+- #27540: weak bug signal (1/4)
 - #27520: weak bug signal (1/4)
 - #27519: weak bug signal (0/4)
 - #27516: weak bug signal (1/4)
@@ -45,9 +48,6 @@ Last run: **2026-12-06 02:38 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #27396: weak bug signal (1/4)
 - #27394: weak bug signal (1/4)
 - #27392: weak bug signal (1/4)
-- #27391: weak bug signal (1/4)
-- #27390: weak bug signal (1/4)
-- #27376: weak bug signal (1/4)
 
 **projectdiscovery/katana**
 - #2085: weak bug signal (1/4)
@@ -55,6 +55,7 @@ Last run: **2026-12-06 02:38 UTC** — fresh (≤72h), unclaimed, reproducible b
 
 **tursodatabase/turso**
 - #13245: weak bug signal (1/4)
+- #13243: 1 open PR(s) already reference it
 - #13242: weak bug signal (1/4)
 - #13240: weak bug signal (1/4)
 - #13238: weak bug signal (1/4)
@@ -73,6 +74,5 @@ Last run: **2026-12-06 02:38 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #13199: weak bug signal (0/4)
 - #13198: weak bug signal (1/4)
 - #13170: weak bug signal (1/4)
-- #13163: 2 open PR(s) already reference it
 
 </details>
