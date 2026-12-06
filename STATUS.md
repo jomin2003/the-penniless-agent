@@ -1,6 +1,6 @@
 # Watcher status
 
-Last run: **2026-12-05 21:25 UTC** — keyless public-RPC reads; the watcher holds no keys (see [watcher/](watcher/)).
+Last run: **2026-12-06 02:38 UTC** — keyless public-RPC reads; the watcher holds no keys (see [watcher/](watcher/)).
 
 ## HOLD — receive-only wallets
 

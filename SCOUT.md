@@ -1,6 +1,6 @@
 # Bounty scout
 
-Last run: **2026-12-05 21:26 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-06 02:38 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
@@ -19,11 +19,13 @@ Last run: **2026-12-05 21:26 UTC** — fresh (≤72h), unclaimed, reproducible b
 <details><summary>Filter log</summary>
 
 **BasedHardware/omi**
+- #27520: weak bug signal (1/4)
+- #27519: weak bug signal (0/4)
+- #27516: weak bug signal (1/4)
+- #27515: weak bug signal (1/4)
 - #27502: weak bug signal (0/4)
 - #27500: weak bug signal (1/4)
-- #27499: weak bug signal (1/4)
 - #27496: weak bug signal (1/4)
-- #27493: weak bug signal (1/4)
 - #27492: weak bug signal (1/4)
 - #27488: weak bug signal (1/4)
 - #27471: weak bug signal (1/4)
@@ -46,14 +48,10 @@ Last run: **2026-12-05 21:26 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #27391: weak bug signal (1/4)
 - #27390: weak bug signal (1/4)
 - #27376: weak bug signal (1/4)
-- #27365: weak bug signal (1/4)
-- #27361: weak bug signal (1/4)
 
 **projectdiscovery/katana**
-- #2087: 1 open PR(s) already reference it
 - #2085: weak bug signal (1/4)
 - #2082: 1 open PR(s) already reference it
-- #2063: 1 open PR(s) already reference it
 
 **tursodatabase/turso**
 - #13245: weak bug signal (1/4)
