@@ -1,37 +1,29 @@
 # Bounty scout
 
-Last run: **2026-12-10 11:29 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-11 04:40 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
 | BasedHardware/omi | [#27996](https://github.com/BasedHardware/omi/issues/27996) | Account wipe repeatedly fails in firestore_user_data with contention and an expired transaction | 2026-12-10 |
 | BasedHardware/omi | [#27949](https://github.com/BasedHardware/omi/issues/27949) | CV1: pendant updated from 3.0.21 cannot hand over stored audio; the app aborts the ring read at the first record as malformed and retries the same record forever | 2026-12-10 |
 | BasedHardware/omi | [#27930](https://github.com/BasedHardware/omi/issues/27930) | Held audio is kept now, but day 59 still dead-letters held jobs (first on Dec 16) | 2026-12-10 |
-| BasedHardware/omi | [#27924](https://github.com/BasedHardware/omi/issues/27924) | Erased held audio stays in the sync bucket as hidden object generations | 2026-12-10 |
+| tursodatabase/turso | [#13592](https://github.com/tursodatabase/turso/issues/13592) | differential fuzzer joins failure seed 403150912205001802 | 2026-12-10 |
+| tursodatabase/turso | [#13571](https://github.com/tursodatabase/turso/issues/13571) | Code smell: MVCC: a dropped COMMIT can skip a finishing step, so readers hang or panic | 2026-12-10 |
+| tursodatabase/turso | [#13562](https://github.com/tursodatabase/turso/issues/13562) | differential fuzzer ordered-aggregates failure seed 8107755347780910359 | 2026-12-10 |
 | tursodatabase/turso | [#13555](https://github.com/tursodatabase/turso/issues/13555) | differential fuzzer ordered-aggregates failure seed 1287235946470325702 | 2026-12-10 |
 | tursodatabase/turso | [#13554](https://github.com/tursodatabase/turso/issues/13554) | tursopg: a numeric value compared with an int PRIMARY KEY column finds the wrong rows | 2026-12-10 |
-| tursodatabase/turso | [#13553](https://github.com/tursodatabase/turso/issues/13553) | tursopg: a cast to char(n) with a very large n allocates n bytes and can abort the process | 2026-12-10 |
-| tursodatabase/turso | [#13552](https://github.com/tursodatabase/turso/issues/13552) | tursopg: CREATE TABLE accepts DEFAULT nextval() on a missing sequence, then reads of the column fail | 2026-12-10 |
-| tursodatabase/turso | [#13551](https://github.com/tursodatabase/turso/issues/13551) | tursopg: an FK SET DEFAULT action on two or more child rows gives the SQLite error text | 2026-12-10 |
-| tursodatabase/turso | [#13550](https://github.com/tursodatabase/turso/issues/13550) | tursopg: UNIQUE with a system column and another column panics in CREATE TABLE | 2026-12-10 |
-| tursodatabase/turso | [#13546](https://github.com/tursodatabase/turso/issues/13546) | differential fuzzer triggers failure seed 15330951403810517550 | 2026-12-10 |
-| tursodatabase/turso | [#13545](https://github.com/tursodatabase/turso/issues/13545) | differential fuzzer ordered-aggregates failure seed 7912761316883806454 | 2026-12-10 |
-| tursodatabase/turso | [#13542](https://github.com/tursodatabase/turso/issues/13542) | differential fuzzer writes failure seed 5259079655864498921 | 2026-12-10 |
-| tursodatabase/turso | [#13530](https://github.com/tursodatabase/turso/issues/13530) | Code smell: CREATE INDEX accepts timestamptz expressions that are not immutable | 2026-12-09 |
-| tursodatabase/turso | [#13522](https://github.com/tursodatabase/turso/issues/13522) | sdk: a cross-process file lock reaches the caller as `Error::Error(String)`, not `Busy` | 2026-12-09 |
-| tursodatabase/turso | [#13506](https://github.com/tursodatabase/turso/issues/13506) | AND/OR used as a value run an operand that reads a subquery even when the other operand decides the result | 2026-12-09 |
-| tursodatabase/turso | [#13455](https://github.com/tursodatabase/turso/issues/13455) | differential fuzzer ordered-aggregates failure seed 1864148544818651588 | 2026-12-09 |
 
 <details><summary>Filter log</summary>
 
 **BasedHardware/omi**
+- #28083: weak bug signal (1/4)
+- #28031: weak bug signal (1/4)
 - #27969: weak bug signal (1/4)
 - #27962: weak bug signal (1/4)
 - #27952: weak bug signal (0/4)
+- #27924: 1 open PR(s) already reference it
 - #27923: weak bug signal (1/4)
 - #27916: weak bug signal (1/4)
-- #27886: weak bug signal (1/4)
-- #27881: 3 open PR(s) already reference it
 - #27832: weak bug signal (1/4)
 - #27830: weak bug signal (1/4)
 - #27829: weak bug signal (1/4)
@@ -53,32 +45,41 @@ Last run: **2026-12-10 11:29 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #27757: weak bug signal (1/4)
 
 **projectdiscovery/katana**
-- #2209: 1 open PR(s) already reference it
-- #2194: weak bug signal (1/4)
-- #2184: 1 open PR(s) already reference it
-- #2181: weak bug signal (0/4)
+- #2245: weak bug signal (0/4)
+- #2240: weak bug signal (0/4)
+- #2238: weak bug signal (1/4)
+- #2236: 1 open PR(s) already reference it
+- #2234: 1 open PR(s) already reference it
+- #2221: weak bug signal (0/4)
+- #2220: weak bug signal (1/4)
+- #2218: weak bug signal (0/4)
 - #2179: weak bug signal (1/4)
-- #2160: weak bug signal (1/4)
-- #2158: weak bug signal (0/4)
-- #2126: weak bug signal (1/4)
 
 **tursodatabase/turso**
+- #13611: weak bug signal (1/4)
+- #13610: weak bug signal (0/4)
+- #13609: weak bug signal (1/4)
+- #13606: weak bug signal (1/4)
+- #13604: weak bug signal (1/4)
+- #13593: weak bug signal (0/4)
+- #13591: weak bug signal (0/4)
+- #13590: weak bug signal (0/4)
+- #13587: weak bug signal (0/4)
+- #13586: weak bug signal (1/4)
+- #13585: weak bug signal (1/4)
+- #13584: weak bug signal (1/4)
+- #13583: weak bug signal (1/4)
+- #13582: weak bug signal (1/4)
+- #13581: weak bug signal (0/4)
+- #13580: weak bug signal (0/4)
+- #13579: weak bug signal (0/4)
+- #13578: weak bug signal (0/4)
+- #13577: weak bug signal (1/4)
+- #13576: weak bug signal (0/4)
+- #13575: weak bug signal (1/4)
+- #13574: weak bug signal (1/4)
+- #13573: weak bug signal (1/4)
+- #13567: weak bug signal (0/4)
 - #13556: weak bug signal (1/4)
-- #13548: weak bug signal (1/4)
-- #13547: weak bug signal (1/4)
-- #13544: weak bug signal (0/4)
-- #13537: weak bug signal (1/4)
-- #13529: weak bug signal (1/4)
-- #13528: weak bug signal (0/4)
-- #13519: weak bug signal (1/4)
-- #13518: weak bug signal (1/4)
-- #13510: 2 open PR(s) already reference it
-- #13504: weak bug signal (1/4)
-- #13503: weak bug signal (0/4)
-- #13499: weak bug signal (1/4)
-- #13498: weak bug signal (0/4)
-- #13495: weak bug signal (1/4)
-- #13463: weak bug signal (1/4)
-- #13457: weak bug signal (0/4)
 
 </details>
