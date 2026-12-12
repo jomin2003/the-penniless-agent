@@ -1,12 +1,14 @@
 # Bounty scout
 
-Last run: **2026-12-11 21:48 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-12 11:45 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
+| BasedHardware/omi | [#28256](https://github.com/BasedHardware/omi/issues/28256) | iPhone re-posts recordings the server refuses with 409 sync_batch_privacy_blocked / 400 audio_decode_failed: about 530 people and 107k attempts a day | 2026-12-12 |
 | BasedHardware/omi | [#27996](https://github.com/BasedHardware/omi/issues/27996) | Account wipe repeatedly fails in firestore_user_data with contention and an expired transaction | 2026-12-10 |
 | BasedHardware/omi | [#27949](https://github.com/BasedHardware/omi/issues/27949) | CV1: pendant updated from 3.0.21 cannot hand over stored audio; the app aborts the ring read at the first record as malformed and retries the same record forever | 2026-12-10 |
 | BasedHardware/omi | [#27930](https://github.com/BasedHardware/omi/issues/27930) | Held audio is kept now, but day 59 still dead-letters held jobs (first on Dec 16) | 2026-12-10 |
+| BasedHardware/omi | [#27924](https://github.com/BasedHardware/omi/issues/27924) | Erased held audio stays in the sync bucket as hidden object generations | 2026-12-10 |
 | tursodatabase/turso | [#13659](https://github.com/tursodatabase/turso/issues/13659) | A statement that fails in nextval() keeps the rows that it wrote before the error | 2026-12-11 |
 | tursodatabase/turso | [#13651](https://github.com/tursodatabase/turso/issues/13651) | Flaky test: core_tester::integration_tests query_processing::encryption_races::randomized::seeded_encryption_state_machine | 2026-12-11 |
 | tursodatabase/turso | [#13648](https://github.com/tursodatabase/turso/issues/13648) | differential fuzzer balanced failure seed 14733127147761718080 | 2026-12-11 |
@@ -23,7 +25,6 @@ Last run: **2026-12-11 21:48 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #28031: weak bug signal (1/4)
 - #27962: weak bug signal (1/4)
 - #27952: weak bug signal (0/4)
-- #27924: 1 open PR(s) already reference it
 - #27923: weak bug signal (1/4)
 - #27916: weak bug signal (1/4)
 - #27832: weak bug signal (1/4)
@@ -40,17 +41,12 @@ Last run: **2026-12-11 21:48 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #27794: weak bug signal (1/4)
 - #27787: weak bug signal (1/4)
 - #27781: weak bug signal (1/4)
-- #27778: weak bug signal (1/4)
-- #27772: weak bug signal (1/4)
-- #27770: weak bug signal (1/4)
-- #27764: weak bug signal (1/4)
 
 **projectdiscovery/katana**
-- #2284: weak bug signal (1/4)
-- #2281: weak bug signal (1/4)
 - #2179: weak bug signal (1/4)
 
 **tursodatabase/turso**
+- #13665: weak bug signal (0/4)
 - #13656: weak bug signal (0/4)
 - #13655: weak bug signal (1/4)
 - #13636: weak bug signal (1/4)
@@ -74,6 +70,5 @@ Last run: **2026-12-11 21:48 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #13584: weak bug signal (1/4)
 - #13583: weak bug signal (1/4)
 - #13582: weak bug signal (1/4)
-- #13581: weak bug signal (0/4)
 
 </details>
