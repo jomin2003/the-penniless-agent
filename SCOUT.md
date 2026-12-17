@@ -1,9 +1,10 @@
 # Bounty scout
 
-Last run: **2026-12-17 15:59 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-17 20:29 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
+| tursodatabase/turso | [#13907](https://github.com/tursodatabase/turso/issues/13907) | differential fuzzer correlated-subqueries failure seed 15953787682844297302 | 2026-12-17 |
 | tursodatabase/turso | [#13892](https://github.com/tursodatabase/turso/issues/13892) | differential fuzzer writes failure seed 11856102762154662942 | 2026-12-17 |
 | tursodatabase/turso | [#13880](https://github.com/tursodatabase/turso/issues/13880) | differential fuzzer balanced failure seed 13831866078473764004 | 2026-12-17 |
 | tursodatabase/turso | [#13878](https://github.com/tursodatabase/turso/issues/13878) | differential fuzzer balanced failure seed 14977601972003504663 | 2026-12-17 |
@@ -33,7 +34,6 @@ Last run: **2026-12-17 15:59 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #2314: weak bug signal (1/4)
 - #2313: weak bug signal (1/4)
 - #2311: weak bug signal (0/4)
-- #2309: 2 open PR(s) already reference it
 - #2307: weak bug signal (0/4)
 - #2305: weak bug signal (0/4)
 - #2303: weak bug signal (0/4)
@@ -44,6 +44,9 @@ Last run: **2026-12-17 15:59 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #2289: weak bug signal (0/4)
 
 **tursodatabase/turso**
+- #13906: weak bug signal (1/4)
+- #13905: weak bug signal (1/4)
+- #13901: weak bug signal (0/4)
 - #13893: weak bug signal (1/4)
 - #13881: weak bug signal (1/4)
 - #13872: weak bug signal (0/4)
@@ -61,9 +64,5 @@ Last run: **2026-12-17 15:59 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #13841: weak bug signal (0/4)
 - #13839: weak bug signal (1/4)
 - #13836: weak bug signal (1/4)
-- #13835: weak bug signal (1/4)
-- #13831: weak bug signal (0/4)
-- #13829: weak bug signal (1/4)
-- #13828: weak bug signal (1/4)
 
 </details>
