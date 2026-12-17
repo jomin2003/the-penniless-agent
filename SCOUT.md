@@ -1,9 +1,11 @@
 # Bounty scout
 
-Last run: **2026-12-17 20:29 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-17 23:49 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
+| tursodatabase/turso | [#13918](https://github.com/tursodatabase/turso/issues/13918) | differential fuzzer ordered-aggregates failure seed 12552645340425398506 | 2026-12-17 |
+| tursodatabase/turso | [#13912](https://github.com/tursodatabase/turso/issues/13912) | issue - wasm: thread pool fails to start | 2026-12-17 |
 | tursodatabase/turso | [#13907](https://github.com/tursodatabase/turso/issues/13907) | differential fuzzer correlated-subqueries failure seed 15953787682844297302 | 2026-12-17 |
 | tursodatabase/turso | [#13892](https://github.com/tursodatabase/turso/issues/13892) | differential fuzzer writes failure seed 11856102762154662942 | 2026-12-17 |
 | tursodatabase/turso | [#13880](https://github.com/tursodatabase/turso/issues/13880) | differential fuzzer balanced failure seed 13831866078473764004 | 2026-12-17 |
@@ -13,7 +15,6 @@ Last run: **2026-12-17 20:29 UTC** — fresh (≤72h), unclaimed, reproducible b
 | tursodatabase/turso | [#13869](https://github.com/tursodatabase/turso/issues/13869) | An INTEGER(5) PRIMARY KEY column becomes the rowid, but in SQLite it does not | 2026-12-17 |
 | tursodatabase/turso | [#13866](https://github.com/tursodatabase/turso/issues/13866) | differential fuzzer joins failure seed 8504437852699553409 | 2026-12-17 |
 | tursodatabase/turso | [#13857](https://github.com/tursodatabase/turso/issues/13857) | Code smell: Error messages and rewritten SQL show names in lowercase instead of as written | 2026-12-16 |
-| tursodatabase/turso | [#13840](https://github.com/tursodatabase/turso/issues/13840) | DELETE from a virtual table with an IN condition crashes the process | 2026-12-16 |
 
 <details><summary>Filter log</summary>
 
@@ -39,11 +40,11 @@ Last run: **2026-12-17 20:29 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #2303: weak bug signal (0/4)
 - #2299: 1 open PR(s) already reference it
 - #2297: weak bug signal (0/4)
-- #2295: weak bug signal (0/4)
 - #2293: weak bug signal (0/4)
 - #2289: weak bug signal (0/4)
 
 **tursodatabase/turso**
+- #13920: weak bug signal (1/4)
 - #13906: weak bug signal (1/4)
 - #13905: weak bug signal (1/4)
 - #13901: weak bug signal (0/4)
@@ -62,7 +63,5 @@ Last run: **2026-12-17 20:29 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #13848: weak bug signal (1/4)
 - #13847: weak bug signal (1/4)
 - #13841: weak bug signal (0/4)
-- #13839: weak bug signal (1/4)
-- #13836: weak bug signal (1/4)
 
 </details>
