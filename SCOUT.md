@@ -1,9 +1,11 @@
 # Bounty scout
 
-Last run: **2026-12-17 23:49 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-18 04:43 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
+| tursodatabase/turso | [#13924](https://github.com/tursodatabase/turso/issues/13924) | differential fuzzer ordered-aggregates failure seed 10869194516507409981 | 2026-12-18 |
+| tursodatabase/turso | [#13923](https://github.com/tursodatabase/turso/issues/13923) | differential fuzzer ordered-aggregates failure seed 17193676436769783444 | 2026-12-18 |
 | tursodatabase/turso | [#13918](https://github.com/tursodatabase/turso/issues/13918) | differential fuzzer ordered-aggregates failure seed 12552645340425398506 | 2026-12-17 |
 | tursodatabase/turso | [#13912](https://github.com/tursodatabase/turso/issues/13912) | issue - wasm: thread pool fails to start | 2026-12-17 |
 | tursodatabase/turso | [#13907](https://github.com/tursodatabase/turso/issues/13907) | differential fuzzer correlated-subqueries failure seed 15953787682844297302 | 2026-12-17 |
@@ -24,24 +26,19 @@ Last run: **2026-12-17 23:49 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #28966: weak bug signal (1/4)
 - #28874: title reads as proposal/question
 - #28618: weak bug signal (1/4)
-- #28578: 1 open PR(s) already reference it
-- #28569: weak bug signal (1/4)
-- #28560: 1 open PR(s) already reference it
 
 **projectdiscovery/katana**
+- #2329: weak bug signal (1/4)
+- #2328: weak bug signal (1/4)
+- #2327: weak bug signal (0/4)
 - #2322: weak bug signal (0/4)
 - #2320: weak bug signal (0/4)
-- #2317: weak bug signal (0/4)
 - #2314: weak bug signal (1/4)
 - #2313: weak bug signal (1/4)
 - #2311: weak bug signal (0/4)
 - #2307: weak bug signal (0/4)
 - #2305: weak bug signal (0/4)
 - #2303: weak bug signal (0/4)
-- #2299: 1 open PR(s) already reference it
-- #2297: weak bug signal (0/4)
-- #2293: weak bug signal (0/4)
-- #2289: weak bug signal (0/4)
 
 **tursodatabase/turso**
 - #13920: weak bug signal (1/4)
@@ -61,7 +58,5 @@ Last run: **2026-12-17 23:49 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #13855: weak bug signal (0/4)
 - #13854: weak bug signal (1/4)
 - #13848: weak bug signal (1/4)
-- #13847: weak bug signal (1/4)
-- #13841: weak bug signal (0/4)
 
 </details>
