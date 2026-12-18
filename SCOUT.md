@@ -1,9 +1,12 @@
 # Bounty scout
 
-Last run: **2026-12-18 04:43 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-18 11:01 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
+| tursodatabase/turso | [#13930](https://github.com/tursodatabase/turso/issues/13930) | differential fuzzer ordered-aggregates failure seed 8225696847819227776 | 2026-12-18 |
+| tursodatabase/turso | [#13928](https://github.com/tursodatabase/turso/issues/13928) | differential fuzzer ordered-aggregates failure seed 5758329587479543194 | 2026-12-18 |
+| tursodatabase/turso | [#13926](https://github.com/tursodatabase/turso/issues/13926) | Turso undoes rows after an ABORT error where SQLite opens no statement journal | 2026-12-18 |
 | tursodatabase/turso | [#13924](https://github.com/tursodatabase/turso/issues/13924) | differential fuzzer ordered-aggregates failure seed 10869194516507409981 | 2026-12-18 |
 | tursodatabase/turso | [#13923](https://github.com/tursodatabase/turso/issues/13923) | differential fuzzer ordered-aggregates failure seed 17193676436769783444 | 2026-12-18 |
 | tursodatabase/turso | [#13918](https://github.com/tursodatabase/turso/issues/13918) | differential fuzzer ordered-aggregates failure seed 12552645340425398506 | 2026-12-17 |
@@ -55,8 +58,5 @@ Last run: **2026-12-18 04:43 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #13859: weak bug signal (1/4)
 - #13858: weak bug signal (1/4)
 - #13856: weak bug signal (1/4)
-- #13855: weak bug signal (0/4)
-- #13854: weak bug signal (1/4)
-- #13848: weak bug signal (1/4)
 
 </details>
