@@ -1,9 +1,10 @@
 # Bounty scout
 
-Last run: **2026-12-19 16:46 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-19 20:08 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
+| BasedHardware/omi | [#29322](https://github.com/BasedHardware/omi/issues/29322) | Pendant restores a stale clock after reboot, so offline recordings get early timestamps that look valid | 2026-12-19 |
 | tursodatabase/turso | [#13981](https://github.com/tursodatabase/turso/issues/13981) | Code smell: ALTER TABLE and trigger WHEN look up bare table names outside the trigger schema | 2026-12-19 |
 | tursodatabase/turso | [#13975](https://github.com/tursodatabase/turso/issues/13975) | differential fuzzer writes failure seed 11863735459733087488 | 2026-12-19 |
 | tursodatabase/turso | [#13964](https://github.com/tursodatabase/turso/issues/13964) | differential fuzzer ordered-aggregates failure seed 13136770174236187779 | 2026-12-19 |
@@ -16,12 +17,11 @@ Last run: **2026-12-19 16:46 UTC** — fresh (≤72h), unclaimed, reproducible b
 | tursodatabase/turso | [#13918](https://github.com/tursodatabase/turso/issues/13918) | differential fuzzer ordered-aggregates failure seed 12552645340425398506 | 2026-12-17 |
 | tursodatabase/turso | [#13912](https://github.com/tursodatabase/turso/issues/13912) | issue - wasm: thread pool fails to start | 2026-12-17 |
 | tursodatabase/turso | [#13907](https://github.com/tursodatabase/turso/issues/13907) | differential fuzzer correlated-subqueries failure seed 15953787682844297302 | 2026-12-17 |
-| tursodatabase/turso | [#13892](https://github.com/tursodatabase/turso/issues/13892) | differential fuzzer writes failure seed 11856102762154662942 | 2026-12-17 |
-| tursodatabase/turso | [#13880](https://github.com/tursodatabase/turso/issues/13880) | differential fuzzer balanced failure seed 13831866078473764004 | 2026-12-17 |
 
 <details><summary>Filter log</summary>
 
 **BasedHardware/omi**
+- #29308: weak bug signal (1/4)
 - #29267: weak bug signal (0/4)
 - #29229: weak bug signal (1/4)
 - #29228: weak bug signal (1/4)
@@ -39,6 +39,12 @@ Last run: **2026-12-19 16:46 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #2313: weak bug signal (1/4)
 
 **tursodatabase/turso**
+- #13995: weak bug signal (1/4)
+- #13992: weak bug signal (1/4)
+- #13990: weak bug signal (1/4)
+- #13989: weak bug signal (1/4)
+- #13987: weak bug signal (1/4)
+- #13986: weak bug signal (1/4)
 - #13977: weak bug signal (1/4)
 - #13976: weak bug signal (1/4)
 - #13962: weak bug signal (0/4)
@@ -51,9 +57,5 @@ Last run: **2026-12-19 16:46 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #13926: 1 open PR(s) already reference it
 - #13920: weak bug signal (1/4)
 - #13906: weak bug signal (1/4)
-- #13905: weak bug signal (1/4)
-- #13901: weak bug signal (0/4)
-- #13893: weak bug signal (1/4)
-- #13881: weak bug signal (1/4)
 
 </details>
