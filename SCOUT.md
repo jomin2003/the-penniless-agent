@@ -1,6 +1,6 @@
 # Bounty scout
 
-Last run: **2026-12-18 20:59 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-19 00:20 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
@@ -17,7 +17,6 @@ Last run: **2026-12-18 20:59 UTC** — fresh (≤72h), unclaimed, reproducible b
 | tursodatabase/turso | [#13880](https://github.com/tursodatabase/turso/issues/13880) | differential fuzzer balanced failure seed 13831866078473764004 | 2026-12-17 |
 | tursodatabase/turso | [#13876](https://github.com/tursodatabase/turso/issues/13876) | MVCC: a Busy re-entry of SequenceCommitInnerTx commits the outer BEGIN CONCURRENT transaction mid-statement, then panics | 2026-12-17 |
 | tursodatabase/turso | [#13874](https://github.com/tursodatabase/turso/issues/13874) | Code smell: PostgreSQL: an integer or oid primary key refuses values that PostgreSQL casts | 2026-12-17 |
-| tursodatabase/turso | [#13869](https://github.com/tursodatabase/turso/issues/13869) | An INTEGER(5) PRIMARY KEY column becomes the rowid, but in SQLite it does not | 2026-12-17 |
 
 <details><summary>Filter log</summary>
 
@@ -28,17 +27,16 @@ Last run: **2026-12-18 20:59 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #28967: weak bug signal (1/4)
 - #28966: weak bug signal (1/4)
 - #28874: title reads as proposal/question
-- #28618: weak bug signal (1/4)
 
 **projectdiscovery/katana**
 - #2322: weak bug signal (0/4)
 - #2320: weak bug signal (0/4)
 - #2314: weak bug signal (1/4)
 - #2313: weak bug signal (1/4)
-- #2307: weak bug signal (0/4)
-- #2303: weak bug signal (0/4)
 
 **tursodatabase/turso**
+- #13962: weak bug signal (0/4)
+- #13961: weak bug signal (0/4)
 - #13948: 1 open PR(s) already reference it
 - #13941: 1 open PR(s) already reference it
 - #13937: 1 open PR(s) already reference it
@@ -54,6 +52,5 @@ Last run: **2026-12-18 20:59 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #13878: 1 open PR(s) already reference it
 - #13872: weak bug signal (0/4)
 - #13871: 1 open PR(s) already reference it
-- #13868: weak bug signal (1/4)
 
 </details>
