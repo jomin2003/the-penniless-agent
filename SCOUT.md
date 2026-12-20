@@ -1,10 +1,12 @@
 # Bounty scout
 
-Last run: **2026-12-20 02:13 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-20 08:39 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
 | BasedHardware/omi | [#29322](https://github.com/BasedHardware/omi/issues/29322) | Pendant restores a stale clock after reboot, so offline recordings get early timestamps that look valid | 2026-12-19 |
+| tursodatabase/turso | [#14002](https://github.com/tursodatabase/turso/issues/14002) | differential fuzzer joins failure seed 3162425195907337322 | 2026-12-20 |
+| tursodatabase/turso | [#14001](https://github.com/tursodatabase/turso/issues/14001) | differential fuzzer ordered-aggregates failure seed 13964218422752977001 | 2026-12-20 |
 | tursodatabase/turso | [#13981](https://github.com/tursodatabase/turso/issues/13981) | Code smell: ALTER TABLE and trigger WHEN look up bare table names outside the trigger schema | 2026-12-19 |
 | tursodatabase/turso | [#13975](https://github.com/tursodatabase/turso/issues/13975) | differential fuzzer writes failure seed 11863735459733087488 | 2026-12-19 |
 | tursodatabase/turso | [#13964](https://github.com/tursodatabase/turso/issues/13964) | differential fuzzer ordered-aggregates failure seed 13136770174236187779 | 2026-12-19 |
@@ -16,15 +18,14 @@ Last run: **2026-12-20 02:13 UTC** — fresh (≤72h), unclaimed, reproducible b
 | tursodatabase/turso | [#13923](https://github.com/tursodatabase/turso/issues/13923) | differential fuzzer ordered-aggregates failure seed 17193676436769783444 | 2026-12-18 |
 | tursodatabase/turso | [#13918](https://github.com/tursodatabase/turso/issues/13918) | differential fuzzer ordered-aggregates failure seed 12552645340425398506 | 2026-12-17 |
 | tursodatabase/turso | [#13912](https://github.com/tursodatabase/turso/issues/13912) | issue - wasm: thread pool fails to start | 2026-12-17 |
-| tursodatabase/turso | [#13907](https://github.com/tursodatabase/turso/issues/13907) | differential fuzzer correlated-subqueries failure seed 15953787682844297302 | 2026-12-17 |
 
 <details><summary>Filter log</summary>
 
 **BasedHardware/omi**
+- #29361: weak bug signal (0/4)
+- #29360: weak bug signal (1/4)
 - #29308: weak bug signal (1/4)
 - #29267: weak bug signal (0/4)
-- #29229: weak bug signal (1/4)
-- #29228: weak bug signal (1/4)
 - #29194: title reads as proposal/question
 - #28976: weak bug signal (1/4)
 - #28967: weak bug signal (1/4)
@@ -52,6 +53,5 @@ Last run: **2026-12-20 02:13 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #13933: weak bug signal (0/4)
 - #13926: 1 open PR(s) already reference it
 - #13920: weak bug signal (1/4)
-- #13906: weak bug signal (1/4)
 
 </details>
