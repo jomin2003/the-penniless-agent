@@ -1,6 +1,6 @@
 # Bounty scout
 
-Last run: **2026-12-20 19:30 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-20 23:12 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
@@ -15,12 +15,11 @@ Last run: **2026-12-20 19:30 UTC** — fresh (≤72h), unclaimed, reproducible b
 | tursodatabase/turso | [#13964](https://github.com/tursodatabase/turso/issues/13964) | differential fuzzer ordered-aggregates failure seed 13136770174236187779 | 2026-12-19 |
 | tursodatabase/turso | [#13936](https://github.com/tursodatabase/turso/issues/13936) | differential fuzzer ordered-aggregates failure seed 13182062221169819036 | 2026-12-18 |
 | tursodatabase/turso | [#13932](https://github.com/tursodatabase/turso/issues/13932) | Flaky test: core_tester::integration_tests multiprocess::test_multiprocess_concurrent_nextval_returns_distinct_values | 2026-12-18 |
-| tursodatabase/turso | [#13930](https://github.com/tursodatabase/turso/issues/13930) | differential fuzzer ordered-aggregates failure seed 8225696847819227776 | 2026-12-18 |
-| tursodatabase/turso | [#13928](https://github.com/tursodatabase/turso/issues/13928) | differential fuzzer ordered-aggregates failure seed 5758329587479543194 | 2026-12-18 |
 
 <details><summary>Filter log</summary>
 
 **BasedHardware/omi**
+- #29418: weak bug signal (1/4)
 - #29361: weak bug signal (0/4)
 - #29360: weak bug signal (1/4)
 - #29308: weak bug signal (1/4)
@@ -31,11 +30,14 @@ Last run: **2026-12-20 19:30 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #28966: weak bug signal (1/4)
 
 **projectdiscovery/katana**
+- #2359: weak bug signal (1/4)
 - #2356: weak bug signal (0/4)
-- #2322: weak bug signal (0/4)
 - #2320: weak bug signal (0/4)
 
 **tursodatabase/turso**
+- #14030: weak bug signal (1/4)
+- #14028: weak bug signal (0/4)
+- #14026: 1 open PR(s) already reference it
 - #14017: weak bug signal (1/4)
 - #14016: weak bug signal (1/4)
 - #13995: weak bug signal (1/4)
@@ -53,6 +55,5 @@ Last run: **2026-12-20 19:30 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #13937: 1 open PR(s) already reference it
 - #13934: weak bug signal (1/4)
 - #13933: weak bug signal (0/4)
-- #13926: 1 open PR(s) already reference it
 
 </details>
