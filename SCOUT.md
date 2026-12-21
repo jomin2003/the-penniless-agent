@@ -1,10 +1,12 @@
 # Bounty scout
 
-Last run: **2026-12-21 09:33 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-21 19:43 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
 | BasedHardware/omi | [#29322](https://github.com/BasedHardware/omi/issues/29322) | Pendant restores a stale clock after reboot, so offline recordings get early timestamps that look valid | 2026-12-19 |
+| tursodatabase/turso | [#14086](https://github.com/tursodatabase/turso/issues/14086) | SHOW server_version and current_setting('server_version_num') fail in tursopg | 2026-12-21 |
+| tursodatabase/turso | [#14057](https://github.com/tursodatabase/turso/issues/14057) | Lazy `OpenEphemeral` for INSERT sources and RETURNING results | 2026-12-21 |
 | tursodatabase/turso | [#14037](https://github.com/tursodatabase/turso/issues/14037) | differential fuzzer ordered-aggregates failure seed 8083816624948650679 | 2026-12-21 |
 | tursodatabase/turso | [#14020](https://github.com/tursodatabase/turso/issues/14020) | differential fuzzer correlated-subqueries failure seed 13623511039119453762 | 2026-12-20 |
 | tursodatabase/turso | [#14019](https://github.com/tursodatabase/turso/issues/14019) | Safe Statement APIs can dereference an invalid callback-provided Stmt pointer | 2026-12-20 |
@@ -12,9 +14,6 @@ Last run: **2026-12-21 09:33 UTC** — fresh (≤72h), unclaimed, reproducible b
 | tursodatabase/turso | [#14002](https://github.com/tursodatabase/turso/issues/14002) | differential fuzzer joins failure seed 3162425195907337322 | 2026-12-20 |
 | tursodatabase/turso | [#14001](https://github.com/tursodatabase/turso/issues/14001) | differential fuzzer ordered-aggregates failure seed 13964218422752977001 | 2026-12-20 |
 | tursodatabase/turso | [#13981](https://github.com/tursodatabase/turso/issues/13981) | Code smell: ALTER TABLE and trigger WHEN look up bare table names outside the trigger schema | 2026-12-19 |
-| tursodatabase/turso | [#13975](https://github.com/tursodatabase/turso/issues/13975) | differential fuzzer writes failure seed 11863735459733087488 | 2026-12-19 |
-| tursodatabase/turso | [#13964](https://github.com/tursodatabase/turso/issues/13964) | differential fuzzer ordered-aggregates failure seed 13136770174236187779 | 2026-12-19 |
-| tursodatabase/turso | [#13936](https://github.com/tursodatabase/turso/issues/13936) | differential fuzzer ordered-aggregates failure seed 13182062221169819036 | 2026-12-18 |
 
 <details><summary>Filter log</summary>
 
@@ -28,10 +27,9 @@ Last run: **2026-12-21 09:33 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #29194: title reads as proposal/question
 
 **projectdiscovery/katana**
+- #2372: weak bug signal (1/4)
 - #2368: weak bug signal (1/4)
-- #2367: weak bug signal (1/4)
 - #2366: weak bug signal (1/4)
-- #2365: weak bug signal (0/4)
 - #2364: weak bug signal (1/4)
 - #2363: weak bug signal (1/4)
 - #2362: weak bug signal (1/4)
@@ -39,6 +37,11 @@ Last run: **2026-12-21 09:33 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #2356: weak bug signal (0/4)
 
 **tursodatabase/turso**
+- #14087: weak bug signal (1/4)
+- #14085: weak bug signal (1/4)
+- #14083: weak bug signal (0/4)
+- #14082: 1 open PR(s) already reference it
+- #14053: weak bug signal (1/4)
 - #14039: weak bug signal (1/4)
 - #14038: weak bug signal (1/4)
 - #14036: weak bug signal (1/4)
@@ -55,9 +58,5 @@ Last run: **2026-12-21 09:33 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #13986: weak bug signal (1/4)
 - #13977: weak bug signal (1/4)
 - #13976: weak bug signal (1/4)
-- #13962: weak bug signal (0/4)
-- #13961: weak bug signal (0/4)
-- #13948: 1 open PR(s) already reference it
-- #13934: weak bug signal (1/4)
 
 </details>
