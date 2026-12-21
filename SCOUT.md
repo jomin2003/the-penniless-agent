@@ -1,6 +1,6 @@
 # Bounty scout
 
-Last run: **2026-12-20 23:12 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-21 02:29 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
@@ -25,14 +25,17 @@ Last run: **2026-12-20 23:12 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #29308: weak bug signal (1/4)
 - #29267: weak bug signal (0/4)
 - #29194: title reads as proposal/question
-- #28976: weak bug signal (1/4)
-- #28967: weak bug signal (1/4)
-- #28966: weak bug signal (1/4)
 
 **projectdiscovery/katana**
+- #2368: weak bug signal (1/4)
+- #2367: weak bug signal (1/4)
+- #2366: weak bug signal (1/4)
+- #2365: weak bug signal (0/4)
+- #2364: weak bug signal (1/4)
+- #2363: weak bug signal (1/4)
+- #2362: weak bug signal (1/4)
 - #2359: weak bug signal (1/4)
 - #2356: weak bug signal (0/4)
-- #2320: weak bug signal (0/4)
 
 **tursodatabase/turso**
 - #14030: weak bug signal (1/4)
