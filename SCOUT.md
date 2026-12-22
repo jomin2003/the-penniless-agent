@@ -1,6 +1,6 @@
 # Bounty scout
 
-Last run: **2026-12-22 16:33 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-22 21:50 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
@@ -15,11 +15,14 @@ Last run: **2026-12-22 16:33 UTC** — fresh (≤72h), unclaimed, reproducible b
 | tursodatabase/turso | [#14106](https://github.com/tursodatabase/turso/issues/14106) | NTH_VALUE(a2.c0, 2) OVER (...) inside CASE ... MIN(..., MAX(6) OVER (...)) panics at core/translate/window.rs:3583:26 | 2026-12-22 |
 | tursodatabase/turso | [#14105](https://github.com/tursodatabase/turso/issues/14105) | MIN(1, LEAD(1) OVER (PARTITION BY DATE())) panics at core/translate/window.rs:3428:22 | 2026-12-22 |
 | tursodatabase/turso | [#14104](https://github.com/tursodatabase/turso/issues/14104) | Recursive CTE with NULL NOT IN (SELECT ... FROM rc) panics at core/vdbe/mod.rs:1487:32: cursor id 1 is None | 2026-12-22 |
-| tursodatabase/turso | [#14091](https://github.com/tursodatabase/turso/issues/14091) | differential fuzzer ordered-aggregates failure seed 10014299487606269062 | 2026-12-21 |
 
 <details><summary>Filter log</summary>
 
 **BasedHardware/omi**
+- #29691: weak bug signal (0/4)
+- #29690: weak bug signal (1/4)
+- #29689: weak bug signal (0/4)
+- #29688: weak bug signal (0/4)
 - #29589: weak bug signal (1/4)
 - #29578: weak bug signal (0/4)
 - #29418: weak bug signal (1/4)
@@ -30,12 +33,16 @@ Last run: **2026-12-22 16:33 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #29267: weak bug signal (0/4)
 
 **projectdiscovery/katana**
-- #2378: weak bug signal (0/4)
-- #2374: weak bug signal (1/4)
 - #2359: weak bug signal (1/4)
 - #2356: weak bug signal (0/4)
 
 **tursodatabase/turso**
+- #14159: weak bug signal (0/4)
+- #14156: weak bug signal (1/4)
+- #14155: weak bug signal (1/4)
+- #14153: weak bug signal (1/4)
+- #14151: weak bug signal (0/4)
+- #14150: weak bug signal (0/4)
 - #14141: weak bug signal (1/4)
 - #14140: weak bug signal (1/4)
 - #14138: weak bug signal (1/4)
@@ -50,10 +57,5 @@ Last run: **2026-12-22 16:33 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #14101: weak bug signal (1/4)
 - #14100: weak bug signal (1/4)
 - #14099: weak bug signal (0/4)
-- #14097: weak bug signal (1/4)
-- #14096: weak bug signal (1/4)
-- #14095: weak bug signal (1/4)
-- #14093: weak bug signal (1/4)
-- #14092: weak bug signal (0/4)
 
 </details>
