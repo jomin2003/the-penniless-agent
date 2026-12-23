@@ -1,14 +1,15 @@
 # Bounty scout
 
-Last run: **2026-12-23 08:41 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-23 16:24 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
 | BasedHardware/omi | [#29540](https://github.com/BasedHardware/omi/issues/29540) | [loop-c] main CI red: gha-[N;1m echo "FAIL: backend unit shard $UNIT_SHARD took ${elapsed}s, over its ${BACKEND_UNIT_STEP_BUDGET_SECONDS}s regres | 2026-12-22 |
+| tursodatabase/turso | [#14220](https://github.com/tursodatabase/turso/issues/14220) | differential fuzzer ordered-aggregates failure seed 4978306672784859101 | 2026-12-23 |
+| tursodatabase/turso | [#14201](https://github.com/tursodatabase/turso/issues/14201) | Code smell: ON CONFLICT DO UPDATE fails a CHECK on a column that it does not change | 2026-12-23 |
+| tursodatabase/turso | [#14200](https://github.com/tursodatabase/turso/issues/14200) | A second open of a database in one process releases the file lock of the first, so a SQLite client can write the database and its write is lost | 2026-12-23 |
+| tursodatabase/turso | [#14197](https://github.com/tursodatabase/turso/issues/14197) | differential fuzzer ordered-aggregates failure seed 3218118537994533345 | 2026-12-23 |
 | tursodatabase/turso | [#14193](https://github.com/tursodatabase/turso/issues/14193) | Code smell: PostgreSQL: repeated column names in a subquery or CREATE TABLE AS become a:1 | 2026-12-23 |
-| tursodatabase/turso | [#14180](https://github.com/tursodatabase/turso/issues/14180) | differential fuzzer correlated-subqueries failure seed 5289775646280811949 | 2026-12-23 |
-| tursodatabase/turso | [#14172](https://github.com/tursodatabase/turso/issues/14172) | CREATE INDEX accepts more than 32 columns | 2026-12-23 |
-| tursodatabase/turso | [#14142](https://github.com/tursodatabase/turso/issues/14142) | differential fuzzer ordered-aggregates failure seed 6328664674940727094 | 2026-12-22 |
 
 <details><summary>Filter log</summary>
 
@@ -27,9 +28,25 @@ Last run: **2026-12-23 08:41 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #29360: weak bug signal (1/4)
 
 **projectdiscovery/katana**
+- #2387: 1 open PR(s) already reference it
+- #2386: weak bug signal (1/4)
+- #2383: 1 open PR(s) already reference it
+- #2381: 1 open PR(s) already reference it
 - #2359: weak bug signal (1/4)
 
 **tursodatabase/turso**
+- #14221: weak bug signal (0/4)
+- #14217: weak bug signal (1/4)
+- #14216: weak bug signal (1/4)
+- #14213: weak bug signal (1/4)
+- #14212: weak bug signal (0/4)
+- #14211: weak bug signal (1/4)
+- #14209: weak bug signal (1/4)
+- #14208: weak bug signal (1/4)
+- #14205: weak bug signal (1/4)
+- #14204: weak bug signal (1/4)
+- #14199: weak bug signal (1/4)
+- #14198: weak bug signal (1/4)
 - #14196: weak bug signal (1/4)
 - #14195: weak bug signal (1/4)
 - #14194: weak bug signal (1/4)
@@ -43,18 +60,5 @@ Last run: **2026-12-23 08:41 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #14184: weak bug signal (1/4)
 - #14183: 1 open PR(s) already reference it
 - #14182: weak bug signal (1/4)
-- #14176: weak bug signal (1/4)
-- #14175: weak bug signal (1/4)
-- #14164: weak bug signal (0/4)
-- #14159: weak bug signal (0/4)
-- #14156: weak bug signal (1/4)
-- #14155: weak bug signal (1/4)
-- #14153: weak bug signal (1/4)
-- #14151: weak bug signal (0/4)
-- #14150: weak bug signal (0/4)
-- #14141: weak bug signal (1/4)
-- #14140: weak bug signal (1/4)
-- #14138: weak bug signal (1/4)
-- #14137: weak bug signal (1/4)
 
 </details>
