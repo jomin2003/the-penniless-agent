@@ -1,6 +1,6 @@
 # Bounty scout
 
-Last run: **2026-12-24 08:31 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-24 16:13 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
@@ -17,6 +17,7 @@ Last run: **2026-12-24 08:31 UTC** — fresh (≤72h), unclaimed, reproducible b
 <details><summary>Filter log</summary>
 
 **BasedHardware/omi**
+- #30112: weak bug signal (1/4)
 - #30064: weak bug signal (0/4)
 - #29851: title reads as proposal/question
 - #29818: title reads as proposal/question
@@ -29,18 +30,28 @@ Last run: **2026-12-24 08:31 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #29578: weak bug signal (0/4)
 
 **projectdiscovery/katana**
+- #2404: weak bug signal (0/4)
+- #2402: weak bug signal (0/4)
+- #2400: weak bug signal (0/4)
+- #2398: weak bug signal (1/4)
+- #2396: weak bug signal (0/4)
+- #2394: weak bug signal (1/4)
+- #2392: weak bug signal (1/4)
+- #2390: weak bug signal (0/4)
 - #2387: 2 open PR(s) already reference it
 - #2386: weak bug signal (1/4)
 - #2383: 1 open PR(s) already reference it
 - #2381: 1 open PR(s) already reference it
 
 **tursodatabase/turso**
+- #14276: 1 open PR(s) already reference it
+- #14275: 1 open PR(s) already reference it
 - #14267: weak bug signal (1/4)
 - #14266: weak bug signal (1/4)
 - #14265: weak bug signal (1/4)
 - #14264: weak bug signal (1/4)
 - #14257: patch already attached
-- #14251: 1 open PR(s) already reference it
+- #14251: 2 open PR(s) already reference it
 - #14250: weak bug signal (1/4)
 - #14248: weak bug signal (1/4)
 - #14246: weak bug signal (1/4)
@@ -56,7 +67,5 @@ Last run: **2026-12-24 08:31 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #14205: weak bug signal (1/4)
 - #14204: weak bug signal (1/4)
 - #14200: 1 open PR(s) already reference it
-- #14199: weak bug signal (1/4)
-- #14198: weak bug signal (1/4)
 
 </details>
