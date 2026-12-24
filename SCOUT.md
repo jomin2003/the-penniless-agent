@@ -1,6 +1,6 @@
 # Bounty scout
 
-Last run: **2026-12-24 16:13 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-24 21:24 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
@@ -18,7 +18,6 @@ Last run: **2026-12-24 16:13 UTC** — fresh (≤72h), unclaimed, reproducible b
 
 **BasedHardware/omi**
 - #30112: weak bug signal (1/4)
-- #30064: weak bug signal (0/4)
 - #29851: title reads as proposal/question
 - #29818: title reads as proposal/question
 - #29744: weak bug signal (1/4)
