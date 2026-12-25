@@ -1,11 +1,12 @@
 # Bounty scout
 
-Last run: **2026-12-25 08:46 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-25 16:22 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
 | BasedHardware/omi | [#30047](https://github.com/BasedHardware/omi/issues/30047) | DevKit v1 (bare XIAO Sense): BLE connect never reaches host, board watchdog-resets in a loop | 2026-12-24 |
 | BasedHardware/omi | [#29540](https://github.com/BasedHardware/omi/issues/29540) | [loop-c] main CI red: gha-[N;1m echo "FAIL: backend unit shard $UNIT_SHARD took ${elapsed}s, over its ${BACKEND_UNIT_STEP_BUDGET_SECONDS}s regres | 2026-12-22 |
+| tursodatabase/turso | [#14303](https://github.com/tursodatabase/turso/issues/14303) | Interrupted sync pull can make the next push overwrite a newer server row | 2026-12-25 |
 | tursodatabase/turso | [#14296](https://github.com/tursodatabase/turso/issues/14296) | RIGHT and FULL JOIN can drop unmatched rows or panic when a correlated WHERE subquery uses a hash join | 2026-12-25 |
 | tursodatabase/turso | [#14294](https://github.com/tursodatabase/turso/issues/14294) | MVCC: a write in a stale transaction returns `Busy` instead of `BusySnapshot`, so it waits the whole `busy_timeout` for nothing | 2026-12-25 |
 | tursodatabase/turso | [#14254](https://github.com/tursodatabase/turso/issues/14254) | A prepared statement with a syntax error returns SQLSTATE XX000, not 42601 | 2026-12-23 |
@@ -18,6 +19,9 @@ Last run: **2026-12-25 08:46 UTC** — fresh (≤72h), unclaimed, reproducible b
 <details><summary>Filter log</summary>
 
 **BasedHardware/omi**
+- #30501: weak bug signal (1/4)
+- #30478: title reads as proposal/question
+- #30404: title reads as proposal/question
 - #30254: weak bug signal (0/4)
 - #30112: weak bug signal (1/4)
 - #29851: title reads as proposal/question
@@ -64,6 +68,5 @@ Last run: **2026-12-25 08:46 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #14213: weak bug signal (1/4)
 - #14212: weak bug signal (0/4)
 - #14211: weak bug signal (1/4)
-- #14209: weak bug signal (1/4)
 
 </details>
