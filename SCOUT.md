@@ -1,18 +1,19 @@
 # Bounty scout
 
-Last run: **2026-12-25 01:38 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-25 08:46 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
 | BasedHardware/omi | [#30047](https://github.com/BasedHardware/omi/issues/30047) | DevKit v1 (bare XIAO Sense): BLE connect never reaches host, board watchdog-resets in a loop | 2026-12-24 |
 | BasedHardware/omi | [#29540](https://github.com/BasedHardware/omi/issues/29540) | [loop-c] main CI red: gha-[N;1m echo "FAIL: backend unit shard $UNIT_SHARD took ${elapsed}s, over its ${BACKEND_UNIT_STEP_BUDGET_SECONDS}s regres | 2026-12-22 |
+| tursodatabase/turso | [#14296](https://github.com/tursodatabase/turso/issues/14296) | RIGHT and FULL JOIN can drop unmatched rows or panic when a correlated WHERE subquery uses a hash join | 2026-12-25 |
+| tursodatabase/turso | [#14294](https://github.com/tursodatabase/turso/issues/14294) | MVCC: a write in a stale transaction returns `Busy` instead of `BusySnapshot`, so it waits the whole `busy_timeout` for nothing | 2026-12-25 |
 | tursodatabase/turso | [#14254](https://github.com/tursodatabase/turso/issues/14254) | A prepared statement with a syntax error returns SQLSTATE XX000, not 42601 | 2026-12-23 |
 | tursodatabase/turso | [#14253](https://github.com/tursodatabase/turso/issues/14253) | Code smell: DDL statements with nothing to do fail on a read-only or query_only connection | 2026-12-23 |
 | tursodatabase/turso | [#14249](https://github.com/tursodatabase/turso/issues/14249) | Code smell: DROP and DELETE change the wrong object when two schemas share a name | 2026-12-23 |
 | tursodatabase/turso | [#14247](https://github.com/tursodatabase/turso/issues/14247) | SELECT pg_catalog.pg_class.relname FROM s.pg_class crashes tursopg | 2026-12-23 |
 | tursodatabase/turso | [#14243](https://github.com/tursodatabase/turso/issues/14243) | bindings/go: `_busy_timeout=10s` sets a timeout of 10 milliseconds, without an error | 2026-12-23 |
 | tursodatabase/turso | [#14220](https://github.com/tursodatabase/turso/issues/14220) | differential fuzzer ordered-aggregates failure seed 4978306672784859101 | 2026-12-23 |
-| tursodatabase/turso | [#14201](https://github.com/tursodatabase/turso/issues/14201) | Code smell: ON CONFLICT DO UPDATE fails a CHECK on a column that it does not change | 2026-12-23 |
 
 <details><summary>Filter log</summary>
 
@@ -21,12 +22,10 @@ Last run: **2026-12-25 01:38 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #30112: weak bug signal (1/4)
 - #29851: title reads as proposal/question
 - #29818: title reads as proposal/question
-- #29744: weak bug signal (1/4)
 - #29691: weak bug signal (0/4)
 - #29690: weak bug signal (1/4)
 - #29689: weak bug signal (0/4)
 - #29688: weak bug signal (0/4)
-- #29589: weak bug signal (1/4)
 - #29578: weak bug signal (0/4)
 
 **projectdiscovery/katana**
@@ -44,6 +43,9 @@ Last run: **2026-12-25 01:38 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #2381: 1 open PR(s) already reference it
 
 **tursodatabase/turso**
+- #14298: weak bug signal (0/4)
+- #14297: weak bug signal (1/4)
+- #14291: 1 open PR(s) already reference it
 - #14276: 1 open PR(s) already reference it
 - #14275: 1 open PR(s) already reference it
 - #14267: weak bug signal (1/4)
@@ -63,9 +65,5 @@ Last run: **2026-12-25 01:38 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #14212: weak bug signal (0/4)
 - #14211: weak bug signal (1/4)
 - #14209: weak bug signal (1/4)
-- #14208: weak bug signal (1/4)
-- #14205: weak bug signal (1/4)
-- #14204: weak bug signal (1/4)
-- #14200: 1 open PR(s) already reference it
 
 </details>
