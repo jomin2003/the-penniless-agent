@@ -1,6 +1,6 @@
 # Bounty scout
 
-Last run: **2026-12-26 08:24 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-26 15:09 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
@@ -30,6 +30,14 @@ Last run: **2026-12-26 08:24 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #29818: title reads as proposal/question
 
 **projectdiscovery/katana**
+- #2423: weak bug signal (1/4)
+- #2421: weak bug signal (0/4)
+- #2419: 1 open PR(s) already reference it
+- #2417: weak bug signal (0/4)
+- #2415: weak bug signal (0/4)
+- #2414: weak bug signal (0/4)
+- #2412: weak bug signal (0/4)
+- #2411: weak bug signal (1/4)
 - #2404: weak bug signal (0/4)
 - #2402: weak bug signal (0/4)
 - #2400: weak bug signal (0/4)
