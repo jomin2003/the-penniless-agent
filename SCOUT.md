@@ -1,9 +1,10 @@
 # Bounty scout
 
-Last run: **2026-12-26 15:09 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-26 19:36 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
+| BasedHardware/omi | [#30991](https://github.com/BasedHardware/omi/issues/30991) | Pipeline Lab exceeds Firestore read budgets in 18 synthetic scenarios on main | 2026-12-26 |
 | BasedHardware/omi | [#30047](https://github.com/BasedHardware/omi/issues/30047) | DevKit v1 (bare XIAO Sense): BLE connect never reaches host, board watchdog-resets in a loop | 2026-12-24 |
 | tursodatabase/turso | [#14303](https://github.com/tursodatabase/turso/issues/14303) | Interrupted sync pull can make the next push overwrite a newer server row | 2026-12-25 |
 | tursodatabase/turso | [#14296](https://github.com/tursodatabase/turso/issues/14296) | RIGHT and FULL JOIN can drop unmatched rows or panic when a correlated WHERE subquery uses a hash join | 2026-12-25 |
@@ -18,8 +19,6 @@ Last run: **2026-12-26 15:09 UTC** — fresh (≤72h), unclaimed, reproducible b
 <details><summary>Filter log</summary>
 
 **BasedHardware/omi**
-- #30749: weak bug signal (1/4)
-- #30629: weak bug signal (1/4)
 - #30538: weak bug signal (0/4)
 - #30501: weak bug signal (1/4)
 - #30478: title reads as proposal/question
@@ -30,10 +29,12 @@ Last run: **2026-12-26 15:09 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #29818: title reads as proposal/question
 
 **projectdiscovery/katana**
+- #2431: weak bug signal (1/4)
+- #2428: 1 open PR(s) already reference it
+- #2426: weak bug signal (0/4)
 - #2423: weak bug signal (1/4)
 - #2421: weak bug signal (0/4)
-- #2419: 1 open PR(s) already reference it
-- #2417: weak bug signal (0/4)
+- #2419: 2 open PR(s) already reference it
 - #2415: weak bug signal (0/4)
 - #2414: weak bug signal (0/4)
 - #2412: weak bug signal (0/4)
@@ -41,9 +42,6 @@ Last run: **2026-12-26 15:09 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #2404: weak bug signal (0/4)
 - #2402: weak bug signal (0/4)
 - #2400: weak bug signal (0/4)
-- #2398: weak bug signal (1/4)
-- #2396: weak bug signal (0/4)
-- #2394: weak bug signal (1/4)
 - #2392: weak bug signal (1/4)
 - #2390: weak bug signal (0/4)
 - #2387: 2 open PR(s) already reference it
