@@ -1,12 +1,16 @@
 # Bounty scout
 
-Last run: **2026-12-28 01:31 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-28 09:32 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
 | BasedHardware/omi | [#31018](https://github.com/BasedHardware/omi/issues/31018) | Automatically save offline Limitless Pendant recordings to the phone | 2026-12-26 |
 | BasedHardware/omi | [#30991](https://github.com/BasedHardware/omi/issues/30991) | Pipeline Lab exceeds Firestore read budgets in 18 synthetic scenarios on main | 2026-12-26 |
-| projectdiscovery/katana | [#2428](https://github.com/projectdiscovery/katana/issues/2428) | A link to an internationalized host is never fetched | 2026-12-26 |
+| tursodatabase/turso | [#14358](https://github.com/tursodatabase/turso/issues/14358) | PRAGMA integrity_check fails and aborts a transaction after PASSIVE checkpoint | 2026-12-28 |
+| tursodatabase/turso | [#14357](https://github.com/tursodatabase/turso/issues/14357) | core/storage: large write transactions take quadratic time when cache spilling is off, the default on WebAssembly | 2026-12-28 |
+| tursodatabase/turso | [#14355](https://github.com/tursodatabase/turso/issues/14355) | Correct the FTS docs for MATCH syntax and transaction visibility | 2026-12-28 |
+| tursodatabase/turso | [#14353](https://github.com/tursodatabase/turso/issues/14353) | Let SQL check whether a stored vector is compatible with a query vector | 2026-12-28 |
+| tursodatabase/turso | [#14352](https://github.com/tursodatabase/turso/issues/14352) | Provide a public Rust API for fixed-scale Float8 vectors and cosine distance | 2026-12-28 |
 | tursodatabase/turso | [#14350](https://github.com/tursodatabase/turso/issues/14350) | bindings/rust: sync reports every connection failure as "client error (Connect)", without the cause | 2026-12-27 |
 | tursodatabase/turso | [#14349](https://github.com/tursodatabase/turso/issues/14349) | bindings/rust: sync cannot open an http:// database when no root certificates are found, and iOS never finds any | 2026-12-27 |
 | tursodatabase/turso | [#14348](https://github.com/tursodatabase/turso/issues/14348) | sync: when several rows have a NULL primary key, a push or pull overwrites or deletes the others | 2026-12-27 |
@@ -25,6 +29,8 @@ Last run: **2026-12-28 01:31 UTC** — fresh (≤72h), unclaimed, reproducible b
 <details><summary>Filter log</summary>
 
 **BasedHardware/omi**
+- #31350: title reads as proposal/question
+- #31319: weak bug signal (1/4)
 - #31061: weak bug signal (1/4)
 - #30538: weak bug signal (0/4)
 - #30501: weak bug signal (1/4)
@@ -38,11 +44,13 @@ Last run: **2026-12-28 01:31 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #2454: weak bug signal (1/4)
 - #2445: weak bug signal (1/4)
 - #2431: weak bug signal (1/4)
+- #2428: 1 open PR(s) already reference it
 - #2426: weak bug signal (0/4)
 - #2415: weak bug signal (0/4)
 - #2414: weak bug signal (0/4)
 
 **tursodatabase/turso**
+- #14356: weak bug signal (0/4)
 - #14346: weak bug signal (1/4)
 - #14345: weak bug signal (1/4)
 - #14343: 1 open PR(s) already reference it
@@ -53,6 +61,5 @@ Last run: **2026-12-28 01:31 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #14328: weak bug signal (1/4)
 - #14298: weak bug signal (0/4)
 - #14297: weak bug signal (1/4)
-- #14291: 1 open PR(s) already reference it
 
 </details>
