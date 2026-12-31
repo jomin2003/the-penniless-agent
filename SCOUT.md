@@ -1,15 +1,14 @@
 # Bounty scout
 
-Last run: **2026-12-31 10:31 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2026-12-31 18:31 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
+| tursodatabase/turso | [#14613](https://github.com/tursodatabase/turso/issues/14613) | core/mvcc: concurrent schema changes can lose a new table or corrupt an index | 2026-12-31 |
 | tursodatabase/turso | [#14593](https://github.com/tursodatabase/turso/issues/14593) | Code smell: Window queries fail on valid subqueries: row comparison, correlated IN, LIMIT | 2026-12-31 |
 | tursodatabase/turso | [#14580](https://github.com/tursodatabase/turso/issues/14580) | Optimizer: get better join plans from row estimates, index search costs and column statistics | 2026-12-31 |
 | tursodatabase/turso | [#14574](https://github.com/tursodatabase/turso/issues/14574) | Reading a table with a negative root page in a damaged database panics | 2026-12-30 |
 | tursodatabase/turso | [#14573](https://github.com/tursodatabase/turso/issues/14573) | Opening a database whose index row holds other SQL panics | 2026-12-30 |
-| tursodatabase/turso | [#14551](https://github.com/tursodatabase/turso/issues/14551) | differential fuzzer ordered-aggregates failure seed 12734686928425336104 | 2026-12-30 |
-| tursodatabase/turso | [#14545](https://github.com/tursodatabase/turso/issues/14545) | differential fuzzer correlated-subqueries failure seed 17779157812522103673 | 2026-12-30 |
 | tursodatabase/turso | [#14539](https://github.com/tursodatabase/turso/issues/14539) | MVCC: BEGIN IMMEDIATE returns Busy while a read-only transaction waits in WaitForDependencies | 2026-12-30 |
 | tursodatabase/turso | [#14538](https://github.com/tursodatabase/turso/issues/14538) | Code smell: ALTER TABLE ADD/DROP COLUMN loses parts of the stored CREATE TABLE text | 2026-12-30 |
 | tursodatabase/turso | [#14533](https://github.com/tursodatabase/turso/issues/14533) | Code smell: Correlated subqueries can return NULL for unmatched rows of a RIGHT JOIN | 2026-12-30 |
@@ -25,8 +24,11 @@ Last run: **2026-12-31 10:31 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #31350: title reads as proposal/question
 
 **projectdiscovery/katana**
+- #2510: weak bug signal (1/4)
 
 **tursodatabase/turso**
+- #14616: weak bug signal (1/4)
+- #14600: weak bug signal (0/4)
 - #14592: weak bug signal (1/4)
 - #14591: weak bug signal (1/4)
 - #14589: 1 open PR(s) already reference it
@@ -47,6 +49,5 @@ Last run: **2026-12-31 10:31 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #14535: weak bug signal (1/4)
 - #14534: weak bug signal (1/4)
 - #14531: weak bug signal (0/4)
-- #14530: weak bug signal (0/4)
 
 </details>
