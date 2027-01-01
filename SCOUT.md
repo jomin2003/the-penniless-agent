@@ -1,12 +1,12 @@
 # Bounty scout
 
-Last run: **2026-12-31 18:31 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
+Last run: **2027-01-01 00:08 UTC** — fresh (≤72h), unclaimed, reproducible bugs on repos with verifiable payout history.
 
 | Repo | Issue | Title | Opened |
 |---|---|---|---|
+| tursodatabase/turso | [#14620](https://github.com/tursodatabase/turso/issues/14620) | Code smell: tursopg: a prepared CREATE TABLE stores a sequence that was dropped | 2026-12-31 |
 | tursodatabase/turso | [#14613](https://github.com/tursodatabase/turso/issues/14613) | core/mvcc: concurrent schema changes can lose a new table or corrupt an index | 2026-12-31 |
 | tursodatabase/turso | [#14593](https://github.com/tursodatabase/turso/issues/14593) | Code smell: Window queries fail on valid subqueries: row comparison, correlated IN, LIMIT | 2026-12-31 |
-| tursodatabase/turso | [#14580](https://github.com/tursodatabase/turso/issues/14580) | Optimizer: get better join plans from row estimates, index search costs and column statistics | 2026-12-31 |
 | tursodatabase/turso | [#14574](https://github.com/tursodatabase/turso/issues/14574) | Reading a table with a negative root page in a damaged database panics | 2026-12-30 |
 | tursodatabase/turso | [#14573](https://github.com/tursodatabase/turso/issues/14573) | Opening a database whose index row holds other SQL panics | 2026-12-30 |
 | tursodatabase/turso | [#14539](https://github.com/tursodatabase/turso/issues/14539) | MVCC: BEGIN IMMEDIATE returns Busy while a read-only transaction waits in WaitForDependencies | 2026-12-30 |
@@ -18,20 +18,18 @@ Last run: **2026-12-31 18:31 UTC** — fresh (≤72h), unclaimed, reproducible b
 **BasedHardware/omi**
 - #31652: weak bug signal (0/4)
 - #31646: weak bug signal (1/4)
-- #31457: title reads as proposal/question
-- #31379: weak bug signal (0/4)
-- #31378: title reads as proposal/question
-- #31350: title reads as proposal/question
 
 **projectdiscovery/katana**
 - #2510: weak bug signal (1/4)
 
 **tursodatabase/turso**
+- #14619: weak bug signal (1/4)
 - #14616: weak bug signal (1/4)
 - #14600: weak bug signal (0/4)
 - #14592: weak bug signal (1/4)
 - #14591: weak bug signal (1/4)
 - #14589: 1 open PR(s) already reference it
+- #14580: 1 open PR(s) already reference it
 - #14577: weak bug signal (1/4)
 - #14575: weak bug signal (1/4)
 - #14569: weak bug signal (1/4)
@@ -40,7 +38,6 @@ Last run: **2026-12-31 18:31 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #14565: weak bug signal (1/4)
 - #14561: weak bug signal (1/4)
 - #14560: weak bug signal (1/4)
-- #14556: 1 open PR(s) already reference it
 - #14549: weak bug signal (1/4)
 - #14548: weak bug signal (1/4)
 - #14546: weak bug signal (1/4)
@@ -48,6 +45,5 @@ Last run: **2026-12-31 18:31 UTC** — fresh (≤72h), unclaimed, reproducible b
 - #14536: weak bug signal (0/4)
 - #14535: weak bug signal (1/4)
 - #14534: weak bug signal (1/4)
-- #14531: weak bug signal (0/4)
 
 </details>
